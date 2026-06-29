@@ -5,4 +5,16 @@
     <processType>Flow</processType>
     <status>Draft</status>
     <triggerType>Record</triggerType>
+    <object>Leave_Request__c</object>
+    <recordChangeType>CreatedOrUpdated</recordChangeType>
+    <conditionRequirements>All</conditionRequirements>
+    <criteria>
+        <name>ApprovedLeaveStatus</name>
+        <booleanFilter>1</booleanFilter>
+        <conditions>
+            <field>Leave_Status__c</field>
+            <operator>equals</operator>
+            <value>Approved</value>
+        </conditions>
+    </criteria>
 </Flow>

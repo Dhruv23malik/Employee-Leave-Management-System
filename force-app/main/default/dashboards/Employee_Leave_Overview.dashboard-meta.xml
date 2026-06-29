@@ -1,0 +1,7 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Dashboard xmlns="http://soap.sforce.com/2006/04/metadata">
+    <developerName>Employee_Leave_Overview</developerName>
+    <label>Employee Leave Overview</label>
+    <title>Employee Leave Overview</title>
+    <description>Dashboard for Employee Leave request metrics and approvals.</description>
+</Dashboard>

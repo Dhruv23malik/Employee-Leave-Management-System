@@ -1,0 +1,23 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Report xmlns="http://soap.sforce.com/2006/04/metadata">
+    <developerName>Employee_Leave_Requests</developerName>
+    <label>Employee Leave Requests</label>
+    <description>Report of leave requests by employee and department.</description>
+    <format>Tabular</format>
+    <reportType>Leave_Request__c</reportType>
+    <columns>
+        <field>Leave_Request__c.Name</field>
+    </columns>
+    <columns>
+        <field>Leave_Request__c.Leave_Type__c</field>
+    </columns>
+    <columns>
+        <field>Leave_Request__c.Leave_Status__c</field>
+    </columns>
+    <columns>
+        <field>Leave_Request__c.Employee_Lookup__r.Name</field>
+    </columns>
+    <columns>
+        <field>Leave_Request__c.Department_Lookup__r.Name</field>
+    </columns>
+</Report>
