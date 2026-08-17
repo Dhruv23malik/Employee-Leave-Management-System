@@ -1,0 +1,55 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<ReportType xmlns="http://soap.sforce.com/2006/04/metadata">
+    <baseObject>Employee__c</baseObject>
+    <category>other</category>
+    <deployed>true</deployed>
+    <description>Employees with their Leave Requests</description>
+    <join>
+        <outerJoin>false</outerJoin>
+        <relationship>Leave_Requests__r</relationship>
+    </join>
+    <label>Employees with Leave Requests</label>
+    <sections>
+        <columns>
+            <checkedByDefault>true</checkedByDefault>
+            <field>Id</field>
+            <table>Employee__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>true</checkedByDefault>
+            <field>Name</field>
+            <table>Employee__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>true</checkedByDefault>
+            <field>Department__c</field>
+            <table>Employee__c</table>
+        </columns>
+        <columns>
+            <checkedByDefault>true</checkedByDefault>
+            <field>Name</field>
+            <table>Employee__c.Leave_Requests__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>true</checkedByDefault>
+            <field>Leave_Type__c</field>
+            <table>Employee__c.Leave_Requests__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>true</checkedByDefault>
+            <field>Status__c</field>
+            <table>Employee__c.Leave_Requests__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>true</checkedByDefault>
+            <field>Start_Date__c</field>
+            <table>Employee__c.Leave_Requests__r</table>
+        </columns>
+        <columns>
+            <checkedByDefault>true</checkedByDefault>
+            <field>End_Date__c</field>
+            <table>Employee__c.Leave_Requests__r</table>
+        </columns>
+        <masterLabel>Employees</masterLabel>
+    </sections>
+</ReportType>
